@@ -1,0 +1,22 @@
+{
+  "collectedAt": "2026-11-30T13:55:32.626Z",
+  "show": false,
+  "minGames": 100,
+  "presidents": 31,
+  "decisions": 727,
+  "endedGames": 7,
+  "fellEarlyPercent": 100,
+  "pledgeSets": 31,
+  "pledgeShare": {
+    "missing": 16,
+    "services": 39,
+    "constitution": 23,
+    "living": 35,
+    "sovereignty": 26,
+    "security": 39,
+    "speech": 10,
+    "jobs": 16,
+    "return": 16,
+    "justice": 10
+  }
+}
