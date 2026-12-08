@@ -392,6 +392,8 @@
     .store { min-width: 0; height: 58px; padding: 0 10px; gap: 9px; }
     .store svg { width: 22px; height: 22px; }
     .store strong { font-size: 17px; }
+    .os-ios .stores, .os-android .stores { display: flex; justify-content: center; }
+    .os-ios .store, .os-android .store { min-width: 240px; }
     .scrollcue { display: none; }
     .card { padding: 24px 18px 20px; }
     .card .say { font-size: 18px; }
@@ -405,6 +407,17 @@
     html { scroll-behavior: auto; }
   }
 </style>
+  <style>
+    .os-ios .store.apk, .os-ios .older, .os-android .store.ios { display: none; }
+  </style>
+  <script>
+    (function () {
+      var ua = navigator.userAgent;
+      var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+      var os = ios ? 'os-ios' : /Android/i.test(ua) ? 'os-android' : '';
+      if (os) document.documentElement.classList.add(os);
+    })();
+  </script>
 </head>
 <body>
 
@@ -422,7 +435,6 @@
     <div class="bg wide" aria-hidden="true"><img src="assets/art/hero-door-wide.jpg" alt="" fetchpriority="high"></div>
     <div class="bg sharp"><img src="assets/art/opening-3.jpg" alt="الرئيس يدخل المكتب للمرة الأولى"></div>
     <div class="copy">
-      <span class="date rise d1">دمشق · كانون الأول 2024</span>
       <h1 class="rise d2">ثمن القرار</h1>
       <p class="line rise d3"><span class="nb">من السهل أن تحكم على القرار.</span> <b class="nb">الصعب أن تدفع ثمنه.</b></p>
       <div class="rise d4">
