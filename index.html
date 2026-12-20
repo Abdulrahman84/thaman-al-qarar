@@ -95,6 +95,9 @@
   .store svg { width: 26px; height: 26px; flex: none; }
   .store small { display: block; font-size: 13px; line-height: 1.2; color: var(--ivory-dim); }
   .store strong { display: block; font-size: 19px; line-height: 1.25; letter-spacing: .01em; }
+  .apk { margin: 14px 0 0; font-size: 16px; line-height: 1.6; color: var(--ivory-dim); }
+  .apk a { display: inline-block; padding: 6px 2px; color: var(--wheat); font-weight: 600; text-underline-offset: 4px; }
+  .apk + .apk { margin-top: 0; font-size: 15px; }
   .note { font-size: 14px; color: var(--ivory-dim); margin: 14px auto 0; max-width: 46ch; line-height: 1.6; }
   .note a { color: var(--wheat); }
 
@@ -395,7 +398,7 @@
   }
 </style>
   <style>
-    .os-ios .store.play, .os-android .store.ios { display: none; }
+    .os-ios .store.play, .os-ios .apk, .os-android .store.ios { display: none; }
   </style>
   <script>
     (function () {
@@ -435,6 +438,7 @@
             <span><small>احصل عليها من</small><strong>Google Play</strong></span>
           </a>
         </div>
+        <p class="apk">Google Play لا يعمل في بلدك؟ <a href="https://github.com/Abdulrahman84/thaman-al-qarar/releases/latest/download/thaman-al-qarar-arm64.apk">حمّل ملف APK</a></p>
       </div>
     </div>
     <span class="scrollcue" aria-hidden="true"></span>
@@ -640,6 +644,8 @@
           <span><small>احصل عليها من</small><strong>Google Play</strong></span>
         </a>
       </div>
+      <p class="apk">Google Play لا يعمل في بلدك؟ <a href="https://github.com/Abdulrahman84/thaman-al-qarar/releases/latest/download/thaman-al-qarar-arm64.apk">حمّل ملف APK</a></p>
+      <p class="apk">جهازك قديم؟ <a href="https://github.com/Abdulrahman84/thaman-al-qarar/releases/latest/download/thaman-al-qarar.apk">حمّل النسخة الشاملة</a></p>
     </div>
   </section>
 </main>
